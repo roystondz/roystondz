@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-label="logout: thanks for stopping by">
+<title>logout: thanks for stopping by</title>
+<style>
+text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;}
+.on{opacity:0;animation:on .01s linear forwards;}
+.fade{opacity:0;animation:fade .45s ease-out forwards;}
+.blink{animation:blink 1.05s steps(1) infinite;}
+@keyframes on{to{opacity:1}}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){.on,.fade{animation-duration:0s!important;animation-delay:0s!important}.blink{animation:none}}
+</style>
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#79c0ff"/><stop offset=".55" stop-color="#d2a8ff"/><stop offset="1" stop-color="#ff7b72"/></linearGradient>
+<radialGradient id="glow" cx=".88" cy=".05" r=".75"><stop offset="0" stop-color="#d2a8ff" stop-opacity=".16"/><stop offset="1" stop-color="#d2a8ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".05" cy="1" r=".6"><stop offset="0" stop-color="#79c0ff" stop-opacity=".08"/><stop offset="1" stop-color="#79c0ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x=".5" y=".5" width="1199" height="91" rx="14" fill="#0b0f14" stroke="#232c38"/>
+<rect x="1" y="1" width="1198" height="90" rx="14" fill="url(#glow)"/>
+<rect x="1" y="1" width="1198" height="90" rx="14" fill="url(#glow2)"/>
+
+<text x="40" y="56" font-size="19" xml:space="preserve" class="on" style="animation-delay:0.40s"><tspan fill="#7ee787" font-weight="700">royston@dz</tspan><tspan fill="#c9d1d9" >:</tspan><tspan fill="#79c0ff" font-weight="700">~</tspan><tspan fill="#c9d1d9" >$ </tspan></text>
+<text x="199.6" y="56" font-size="19" xml:space="preserve" class="on" style="animation-delay:0.75s"><tspan fill="#f0f6fc" >e</tspan></text>
+<text x="211.0" y="56" font-size="19" xml:space="preserve" class="on" style="animation-delay:0.84s"><tspan fill="#f0f6fc" >x</tspan></text>
+<text x="222.4" y="56" font-size="19" xml:space="preserve" class="on" style="animation-delay:0.93s"><tspan fill="#f0f6fc" >i</tspan></text>
+<text x="233.8" y="56" font-size="19" xml:space="preserve" class="on" style="animation-delay:1.02s"><tspan fill="#f0f6fc" >t</tspan></text>
+<text x="290.79999999999995" y="56" font-size="19" xml:space="preserve" class="fade" style="animation-delay:1.51s"><tspan fill="#6e7681" >logout</tspan><tspan fill="#6e7681" >  ·  </tspan><tspan fill="#c9d1d9" >thanks for stopping by </tspan><tspan fill="#d2a8ff" >✦</tspan></text>
+<text x="1160" y="56" font-size="15" xml:space="preserve" class="fade" style="animation-delay:1.91s" text-anchor="end"><tspan fill="#6e7681" >[process completed]</tspan></text>
+</svg>

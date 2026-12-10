@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="268" viewBox="0 0 600 268" role="img" aria-label="EV Station Finder: Finds the best nearby EV charging station by racing four strategies against each other: Dijkstra, A*, a genetic algorithm and a machine-learning ranker. Stack: Graph search, Genetic algorithms, ML.">
+<title>EV Station Finder: Finds the best nearby EV charging station by racing four strategies against each other: Dijkstra, A*, a genetic algorithm and a machine-learning ranker. Stack: Graph search, Genetic algorithms, ML.</title>
+<style>
+text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;}
+.on{opacity:0;animation:on .01s linear forwards;}
+.fade{opacity:0;animation:fade .45s ease-out forwards;}
+.blink{animation:blink 1.05s steps(1) infinite;}
+@keyframes on{to{opacity:1}}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){.on,.fade{animation-duration:0s!important;animation-delay:0s!important}.blink{animation:none}}
+</style>
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#79c0ff"/><stop offset=".55" stop-color="#d2a8ff"/><stop offset="1" stop-color="#ff7b72"/></linearGradient>
+<radialGradient id="glow" cx=".88" cy=".05" r=".75"><stop offset="0" stop-color="#d2a8ff" stop-opacity=".16"/><stop offset="1" stop-color="#d2a8ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".05" cy="1" r=".6"><stop offset="0" stop-color="#79c0ff" stop-opacity=".08"/><stop offset="1" stop-color="#79c0ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x=".5" y=".5" width="599" height="267" rx="14" fill="#0b0f14" stroke="#232c38"/>
+<rect x="1" y="1" width="598" height="266" rx="14" fill="url(#glow)"/>
+<rect x="1" y="1" width="598" height="266" rx="14" fill="url(#glow2)"/>
+
+<rect x="1" y="22" width="4" height="224" rx="2" fill="#ffa657"/>
+<text x="28" y="40" font-size="14" xml:space="preserve"><tspan fill="#6e7681" >~/projects/</tspan><tspan fill="#ffa657" >ev-finder</tspan></text>
+<text x="576" y="40" font-size="13" xml:space="preserve" text-anchor="end"><tspan fill="#6e7681" >Algorithms · Maps · 2025</tspan></text>
+<text x="28" y="80" font-size="25" xml:space="preserve"><tspan fill="#f0f6fc" font-weight="800">EV Station Finder</tspan></text>
+<text x="28" y="114" font-size="15" xml:space="preserve"><tspan fill="#c9d1d9" >Finds the best nearby EV charging station by racing four</tspan></text>
+<text x="28" y="137" font-size="15" xml:space="preserve"><tspan fill="#c9d1d9" >strategies against each other: Dijkstra, A*, a genetic</tspan></text>
+<text x="28" y="160" font-size="15" xml:space="preserve"><tspan fill="#c9d1d9" >algorithm and a machine-learning ranker.</tspan></text>
+<rect x="28.0" y="221" width="113.6" height="26" rx="13.0" fill="#161d27" stroke="#ffa657" stroke-opacity=".35"/>
+<text x="38" y="240" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >Graph search</tspan></text>
+<rect x="149.6" y="221" width="160.4" height="26" rx="13.0" fill="#161d27" stroke="#ffa657" stroke-opacity=".35"/>
+<text x="159.6" y="240" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >Genetic algorithms</tspan></text>
+<rect x="318.0" y="221" width="35.6" height="26" rx="13.0" fill="#161d27" stroke="#ffa657" stroke-opacity=".35"/>
+<text x="328.0" y="240" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >ML</tspan></text>
+<circle cx="510" cy="235.5" r="4.5" fill="#7ee787"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="520" y="240" font-size="13" xml:space="preserve"><tspan fill="#7ee787" >live</tspan></text>
+<text x="576" y="80" font-size="18" xml:space="preserve" text-anchor="end"><tspan fill="#6e7681" >↗</tspan></text>
+</svg>
