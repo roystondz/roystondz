@@ -115,13 +115,13 @@ def esc(s):
     return escape(s, quote=True)
 
 
-def svg(w, h, label, body, chrome_title=None, css=""):
+def svg(w, h, label, body, chrome_title=None, css="", title_size=14):
     chrome = ""
     if chrome_title is not None:
         chrome = f"""<path d="M1 44V15A14 14 0 0 1 15 1H{w-15}A14 14 0 0 1 {w-1} 15V44Z" fill="{C['bar']}"/>
 <line x1="1" x2="{w-1}" y1="44.5" y2="44.5" stroke="{C['border']}"/>
 <circle cx="26" cy="22.5" r="6.5" fill="#ff5f57"/><circle cx="48" cy="22.5" r="6.5" fill="#febc2e"/><circle cx="70" cy="22.5" r="6.5" fill="#28c840"/>
-<text x="{w/2}" y="27.5" text-anchor="middle" font-size="14" fill="{C['dim']}">{esc(chrome_title)}</text>"""
+<text x="{w/2}" y="27.5" text-anchor="middle" font-size="{title_size}" fill="{C['dim']}">{esc(chrome_title)}</text>"""
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(label)}">
 <title>{esc(label)}</title>
 <style>{BASE_CSS}{css}</style>
@@ -254,21 +254,54 @@ def neofetch():
     return svg(w, h, "About Royston: " + "; ".join(f"{k}: {v}" for k, v in INFO), "\n".join(b), f"{HOST}: ~ — neofetch")
 
 
-def project_card(p, i, height, lines_max):
-    w = 600
+# Project cards are one narrow design used everywhere: two fit side by side in
+# GitHub's widest README column (846px), and they stack on laptops and phones.
+CARD_W, CARD_CHARS = 400, 39
+
+
+def chip_rows(items, size, avail):
+    rows, cur, used = [], [], 0
+    for it in items:
+        w = len(it) * size * CW + 20
+        if cur and used + w > avail:
+            rows.append(cur)
+            cur, used = [], 0
+        cur.append(it)
+        used += w + 8
+    if cur:
+        rows.append(cur)
+    return rows
+
+
+def chip_block(x, y, items, size, accent, avail, row_h=30):
+    """Chips that wrap onto new rows. Returns (svg, baseline of the last row)."""
+    rows = chip_rows(items, size, avail)
+    out = [chips(x, y + r * row_h, row, size, accent) for r, row in enumerate(rows)]
+    return "\n".join(out), y + (len(rows) - 1) * row_h
+
+
+def card_height(p):
+    n = len(textwrap.wrap(p["summary"], CARD_CHARS))
+    r = len(chip_rows(p["stack"], 12, CARD_W - 44))
+    return 126 + (n - 1) * 22 + 40 + (r - 1) * 30 + 24
+
+
+def project_card(p, i, height):
+    w, x = CARD_W, 24
     acc = ACCENTS[i % len(ACCENTS)]
     b = [f'<rect x="1" y="22" width="4" height="{height - 44}" rx="2" fill="{C[acc]}"/>']
-    b.append(text(28, 40, 14, [("~/projects/", "dim"), (p["slug"], acc)]))
-    b.append(text(w - 24, 40, 13, [(f'{p["kind"]} · {p["year"]}', "dim")], anchor="end"))
-    b.append(text(28, 80, 25, [(p["title"], "bright", 'font-weight="800"')]))
-    for j, line in enumerate(textwrap.wrap(p["summary"], 60)[:lines_max]):
-        b.append(text(28, 114 + j * 23, 15, [(line, "text")]))
-    cy = height - 28
-    b.append(chips(28, cy, p["stack"], 13, acc, max_x=w - 110 if p.get("live") else w - 24))
+    b.append(text(x, 36, 12, [("~/projects/", "dim"), (p["slug"], acc)]))
+    b.append(text(x, 70, 22, [(p["title"], "bright", 'font-weight="800"')]))
+    b.append(text(w - 20, 70, 18, [("↗", "dim")], anchor="end"))
+    b.append(text(x, 94, 12, [(f'{p["kind"]} · {p["year"]}', "dim")]))
     if p.get("live"):
-        b.append(f'<circle cx="{w - 90}" cy="{cy - 4.5}" r="4.5" fill="{C["green"]}"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>')
-        b.append(text(w - 80, cy, 13, [("live", "green")]))
-    b.append(text(w - 24, 80, 18, [("↗", "dim")], anchor="end"))
+        b.append(f'<circle cx="{w - 58}" cy="90" r="4" fill="{C["green"]}"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>')
+        b.append(text(w - 20, 94, 12, [("live", "green")], anchor="end"))
+    for j, line in enumerate(textwrap.wrap(p["summary"], CARD_CHARS)):
+        b.append(text(x, 126 + j * 22, 15, [(line, "text")]))
+    rows = len(chip_rows(p["stack"], 12, w - 44))
+    chip_svg, _ = chip_block(x, height - 24 - (rows - 1) * 30, p["stack"], 12, acc, w - 44)
+    b.append(chip_svg)
     return svg(w, height, f'{p["title"]}: {p["summary"]} Stack: {", ".join(p["stack"])}.', "\n".join(b))
 
 
@@ -312,17 +345,116 @@ def footer():
     return svg(w, h, "logout: thanks for stopping by", "\n".join(b))
 
 
+# ─────────────────────── phone layouts ──────────────────────────
+# GitHub's README column is ~293px wide on a 375px phone. These are drawn on a
+# 380px canvas so text lands around 12px on screen, instead of ~5px when the
+# 1200px desktop art is squeezed down. The README swaps them in below 768px.
+MW, MX = 380, 20
+
+
+def header_m():
+    ty = Typer(speed=0.06)
+    b = [ty.prompt(MX, 78, 15, "whoami")]
+    b.append(text(MX, 128, 36, [("Royston Akash", "url(#g)", 'font-weight="800"')], "fade", ty.t))
+    b.append(text(MX, 170, 36, [("Dsouza", "url(#g)", 'font-weight="800"')], "fade", ty.t + 0.1))
+    ty.wait(0.3)
+    b.append(text(MX, 204, 16, [("Software Engineer", "bright", 'font-weight="700"')], "fade", ty.t))
+    b.append(text(MX, 228, 14, [("full-stack", "text"), (" · ", "dim"), ("systems", "text"), (" · ", "dim"), ("agentic AI", "text")], "fade", ty.t + 0.1))
+    ty.wait(0.5)
+    b.append(ty.prompt(MX, 274, 15, "cat now.md"))
+    y = 304
+    for i, line in enumerate(NOW):
+        for j, seg in enumerate(textwrap.wrap(line, 36)):
+            b.append(text(MX, y, 14, [("▸ " if j == 0 else "  ", ACCENTS[i]), (seg, "text")], "fade", ty.t))
+            y += 21
+        y += 7
+        ty.wait(0.18)
+    y += 20
+    b.append(text(MX, y, 15, prompt_parts(), "on", ty.t))
+    cx = MX + (len(HOST) + 4) * 15 * CW
+    b.append(f'<g class="on" style="animation-delay:{ty.t:.2f}s"><rect class="blink" x="{cx}" y="{y - 13}" width="9" height="17" fill="{C["green"]}"/></g>')
+    return svg(MW, y + 28, "Royston Akash Dsouza: software engineer. Full-stack, distributed systems and agentic AI.",
+               "\n".join(b), "~ — zsh", title_size=12)
+
+
+def neofetch_m():
+    b = [text(MX, 76, 14, prompt_parts() + [("neofetch", "bright")])]
+    art_size = 20
+    ax = (MW - len(ART[0]) * art_size * CW) / 2
+    for i, line in enumerate(ART):
+        b.append(text(round(ax, 1), 116 + i * art_size, art_size, [(line, "url(#g)")], "fade", 0.1 + i * 0.06))
+    b.append(text(MW / 2, 116 + len(ART) * art_size + 22, 13, [("github.com/roystondz", "dim")], "fade", 0.5, "middle"))
+    y, d = 296, 0.15
+    b.append(text(MX, y, 15, [("royston", "cyan", 'font-weight="700"'), ("@", "text"), ("github", "cyan", 'font-weight="700"')], "fade", d))
+    b.append(text(MX, y + 22, 15, [("─" * 17, "dim")], "fade", d))
+    y += 58
+    for i, (k, v) in enumerate(INFO):
+        d += 0.05
+        g = [text(MX, y, 12, [(k.upper(), ACCENTS[i % len(ACCENTS)], 'font-weight="700" letter-spacing="1"')])]
+        for j, seg in enumerate(textwrap.wrap(v, 38)):
+            g.append(text(MX, y + 21 + j * 20, 14, [(seg, "text")]))
+        b.append(f'<g class="fade" style="animation-delay:{d:.2f}s">' + "".join(g) + "</g>")
+        y += 21 + 20 * len(textwrap.wrap(v, 38)) + 14
+    for i, c in enumerate(["#30363d", "pink", "green", "yellow", "cyan", "purple", "orange", "bright"]):
+        b.append(f'<rect class="fade" style="animation-delay:{d + 0.1 + i * 0.04:.2f}s" x="{MX + i * 36}" y="{y - 6}" width="32" height="18" rx="3" fill="{C.get(c, c)}"/>')
+    return svg(MW, y + 36, "About Royston: " + "; ".join(f"{k}: {v}" for k, v in INFO), "\n".join(b), "~ — neofetch", title_size=12)
+
+
+def gitlog_m():
+    gx, cx = 26, 50
+    avail = MW - cx - 18
+    b = [text(MX, 76, 14, prompt_parts("~/career") + [("git log --graph", "bright")])]
+    y, first = 124, None
+    for i, c in enumerate(CAREER):
+        acc = ACCENTS[i % len(ACCENTS)]
+        sha = hashlib.sha1(c["org"].encode()).hexdigest()[:7]
+        first = first or y
+        g = [f'<circle cx="{gx}" cy="{y - 5}" r="7" fill="{C["bg"]}" stroke="{C[acc]}" stroke-width="3"/>']
+        if c.get("head"):
+            g.append(f'<circle cx="{gx}" cy="{y - 5}" r="12" fill="none" stroke="{C[acc]}"><animate attributeName="r" values="8;15;8" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0;.6" dur="2.4s" repeatCount="indefinite"/></circle>')
+        parts = [(sha, "yellow")]
+        if c.get("head"):
+            parts += [("  (", "yellow"), ("HEAD -> ", "cyan", 'font-weight="700"'), ("main", "green", 'font-weight="700"'), (")", "yellow")]
+        g.append(text(cx, y, 13, parts))
+        g.append(text(cx, y + 25, 16, [(c["role"], "bright", 'font-weight="700"')]))
+        g.append(text(cx, y + 47, 14, [("@ ", "dim"), (c["org"], acc, 'font-weight="700"')]))
+        g.append(text(cx, y + 69, 13, [(c["when"], "dim")]))
+        ny = y + 93
+        for seg in textwrap.wrap(c["note"], 38):
+            g.append(text(cx, ny, 13, [(seg, "text")]))
+            ny += 19
+        chip_svg, last = chip_block(cx, ny + 14, c["skills"], 12, acc, avail)
+        g.append(chip_svg)
+        b.append(f'<g class="fade" style="animation-delay:{0.15 + i * 0.22:.2f}s">' + "".join(g) + "</g>")
+        y = last + 50
+    b.insert(1, f'<line x1="{gx}" x2="{gx}" y1="{first - 5}" y2="{y - 5}" stroke="{C["border"]}" stroke-width="3"/>')
+    b.append(f'<g class="fade" style="animation-delay:{0.15 + len(CAREER) * 0.22:.2f}s"><circle cx="{gx}" cy="{y - 5}" r="5" fill="{C["dim"]}"/>')
+    b.append(text(cx, y, 13, [("0000001", "yellow"), (" initial commit", "dim")]) + "</g>")
+    label = "Career: " + "; ".join(f'{c["role"]} at {c["org"]} ({c["when"]}): {c["note"]}' for c in CAREER)
+    return svg(MW, y + 30, label, "\n".join(b), "~/career — git log", title_size=12)
+
+
+def footer_m():
+    ty = Typer(start=0.4, speed=0.09)
+    b = [ty.prompt(MX, 44, 15, "exit")]
+    b.append(text(MX, 74, 14, [("logout", "dim"), (" · ", "dim"), ("thanks for stopping by ", "text"), ("✦", "purple")], "fade", ty.t + 0.1))
+    return svg(MW, 100, "logout: thanks for stopping by", "\n".join(b))
+
+
 def main():
     (OUT / "projects").mkdir(parents=True, exist_ok=True)
-    (OUT / "header.svg").write_text(header())
-    (OUT / "neofetch.svg").write_text(neofetch())
-    (OUT / "career.svg").write_text(gitlog())
-    (OUT / "footer.svg").write_text(footer())
-    lines_max = max(len(textwrap.wrap(p["summary"], 60)) for p in PROJECTS)
-    height = 114 + lines_max * 23 + 62
+    (OUT / "mobile").mkdir(parents=True, exist_ok=True)
+    built = {
+        "header.svg": header(), "neofetch.svg": neofetch(), "career.svg": gitlog(), "footer.svg": footer(),
+        "mobile/header.svg": header_m(), "mobile/neofetch.svg": neofetch_m(),
+        "mobile/career.svg": gitlog_m(), "mobile/footer.svg": footer_m(),
+    }
+    height = max(card_height(p) for p in PROJECTS)
     for i, p in enumerate(PROJECTS):
-        (OUT / "projects" / f'{p["slug"]}.svg').write_text(project_card(p, i, height, lines_max))
-    print(f"built {4 + len(PROJECTS)} SVGs in {OUT}")
+        built[f'projects/{p["slug"]}.svg'] = project_card(p, i, height)
+    for name, content in built.items():
+        (OUT / name).write_text(content)
+    print(f"built {len(built)} SVGs in {OUT}")
 
 
 if __name__ == "__main__":

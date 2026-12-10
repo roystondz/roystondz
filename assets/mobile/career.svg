@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="796" viewBox="0 0 380 796" role="img" aria-label="Career: Software Engineering Intern at Hewlett Packard Enterprise (Mar 2026 → Aug 2026): NetSA backend: sustainability goal tracking, proactive alerting, quarterly reporting; AI/ML Intern at Zephyr Technologies &amp; Solutions (Jun 2025 → Aug 2025): Data cleaning and preprocessing, feature encoding, model evaluation (F1, confusion matrices); Intern at Siemens Energy · Kuwait (May 2024 → Jun 2024): IT ticketing and support, Microsoft Azure administration, developer onboarding">
+<title>Career: Software Engineering Intern at Hewlett Packard Enterprise (Mar 2026 → Aug 2026): NetSA backend: sustainability goal tracking, proactive alerting, quarterly reporting; AI/ML Intern at Zephyr Technologies &amp; Solutions (Jun 2025 → Aug 2025): Data cleaning and preprocessing, feature encoding, model evaluation (F1, confusion matrices); Intern at Siemens Energy · Kuwait (May 2024 → Jun 2024): IT ticketing and support, Microsoft Azure administration, developer onboarding</title>
+<style>
+text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;}
+.on{opacity:0;animation:on .01s linear forwards;}
+.fade{opacity:0;animation:fade .45s ease-out forwards;}
+.blink{animation:blink 1.05s steps(1) infinite;}
+@keyframes on{to{opacity:1}}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){.on,.fade{animation-duration:0s!important;animation-delay:0s!important}.blink{animation:none}}
+</style>
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#79c0ff"/><stop offset=".55" stop-color="#d2a8ff"/><stop offset="1" stop-color="#ff7b72"/></linearGradient>
+<radialGradient id="glow" cx=".88" cy=".05" r=".75"><stop offset="0" stop-color="#d2a8ff" stop-opacity=".16"/><stop offset="1" stop-color="#d2a8ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".05" cy="1" r=".6"><stop offset="0" stop-color="#79c0ff" stop-opacity=".08"/><stop offset="1" stop-color="#79c0ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x=".5" y=".5" width="379" height="795" rx="14" fill="#0b0f14" stroke="#232c38"/>
+<rect x="1" y="1" width="378" height="794" rx="14" fill="url(#glow)"/>
+<rect x="1" y="1" width="378" height="794" rx="14" fill="url(#glow2)"/>
+<path d="M1 44V15A14 14 0 0 1 15 1H365A14 14 0 0 1 379 15V44Z" fill="#141a22"/>
+<line x1="1" x2="379" y1="44.5" y2="44.5" stroke="#232c38"/>
+<circle cx="26" cy="22.5" r="6.5" fill="#ff5f57"/><circle cx="48" cy="22.5" r="6.5" fill="#febc2e"/><circle cx="70" cy="22.5" r="6.5" fill="#28c840"/>
+<text x="190.0" y="27.5" text-anchor="middle" font-size="12" fill="#6e7681">~/career — git log</text>
+<text x="20" y="76" font-size="14" xml:space="preserve"><tspan fill="#7ee787" font-weight="700">royston@dz</tspan><tspan fill="#c9d1d9" >:</tspan><tspan fill="#79c0ff" font-weight="700">~/career</tspan><tspan fill="#c9d1d9" >$ </tspan><tspan fill="#f0f6fc" >git log --graph</tspan></text>
+<line x1="26" x2="26" y1="119" y2="761" stroke="#232c38" stroke-width="3"/>
+<g class="fade" style="animation-delay:0.15s"><circle cx="26" cy="119" r="7" fill="#0b0f14" stroke="#79c0ff" stroke-width="3"/><circle cx="26" cy="119" r="12" fill="none" stroke="#79c0ff"><animate attributeName="r" values="8;15;8" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0;.6" dur="2.4s" repeatCount="indefinite"/></circle><text x="50" y="124" font-size="13" xml:space="preserve"><tspan fill="#e3b341" >20e1270</tspan><tspan fill="#e3b341" >  (</tspan><tspan fill="#79c0ff" font-weight="700">HEAD -&gt; </tspan><tspan fill="#7ee787" font-weight="700">main</tspan><tspan fill="#e3b341" >)</tspan></text><text x="50" y="149" font-size="16" xml:space="preserve"><tspan fill="#f0f6fc" font-weight="700">Software Engineering Intern</tspan></text><text x="50" y="171" font-size="14" xml:space="preserve"><tspan fill="#6e7681" >@ </tspan><tspan fill="#79c0ff" font-weight="700">Hewlett Packard Enterprise</tspan></text><text x="50" y="193" font-size="13" xml:space="preserve"><tspan fill="#6e7681" >Mar 2026 → Aug 2026</tspan></text><text x="50" y="217" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >NetSA backend: sustainability goal</tspan></text><text x="50" y="236" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >tracking, proactive alerting,</tspan></text><text x="50" y="255" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >quarterly reporting</tspan></text><rect x="50.0" y="270" width="63.2" height="25" rx="12.5" fill="#161d27" stroke="#79c0ff" stroke-opacity=".35"/>
+<text x="60" y="288" font-size="12" xml:space="preserve"><tspan fill="#c9d1d9" >Python</tspan></text>
+<rect x="121.2" y="270" width="34.4" height="25" rx="12.5" fill="#161d27" stroke="#79c0ff" stroke-opacity=".35"/>
+<text x="131.2" y="288" font-size="12" xml:space="preserve"><tspan fill="#c9d1d9" >Go</tspan></text></g>
+<g class="fade" style="animation-delay:0.37s"><circle cx="26" cy="333" r="7" fill="#0b0f14" stroke="#d2a8ff" stroke-width="3"/><text x="50" y="338" font-size="13" xml:space="preserve"><tspan fill="#e3b341" >c5b2b36</tspan></text><text x="50" y="363" font-size="16" xml:space="preserve"><tspan fill="#f0f6fc" font-weight="700">AI/ML Intern</tspan></text><text x="50" y="385" font-size="14" xml:space="preserve"><tspan fill="#6e7681" >@ </tspan><tspan fill="#d2a8ff" font-weight="700">Zephyr Technologies &amp; Solutions</tspan></text><text x="50" y="407" font-size="13" xml:space="preserve"><tspan fill="#6e7681" >Jun 2025 → Aug 2025</tspan></text><text x="50" y="431" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >Data cleaning and preprocessing,</tspan></text><text x="50" y="450" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >feature encoding, model evaluation</tspan></text><text x="50" y="469" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >(F1, confusion matrices)</tspan></text><rect x="50.0" y="484" width="63.2" height="25" rx="12.5" fill="#161d27" stroke="#d2a8ff" stroke-opacity=".35"/>
+<text x="60" y="502" font-size="12" xml:space="preserve"><tspan fill="#c9d1d9" >Python</tspan></text>
+<rect x="121.2" y="484" width="63.2" height="25" rx="12.5" fill="#161d27" stroke="#d2a8ff" stroke-opacity=".35"/>
+<text x="131.2" y="502" font-size="12" xml:space="preserve"><tspan fill="#c9d1d9" >Pandas</tspan></text>
+<rect x="192.4" y="484" width="56.0" height="25" rx="12.5" fill="#161d27" stroke="#d2a8ff" stroke-opacity=".35"/>
+<text x="202.4" y="502" font-size="12" xml:space="preserve"><tspan fill="#c9d1d9" >NumPy</tspan></text>
+<rect x="256.4" y="484" width="34.4" height="25" rx="12.5" fill="#161d27" stroke="#d2a8ff" stroke-opacity=".35"/>
+<text x="266.4" y="502" font-size="12" xml:space="preserve"><tspan fill="#c9d1d9" >ML</tspan></text></g>
+<g class="fade" style="animation-delay:0.59s"><circle cx="26" cy="547" r="7" fill="#0b0f14" stroke="#7ee787" stroke-width="3"/><text x="50" y="552" font-size="13" xml:space="preserve"><tspan fill="#e3b341" >56b0012</tspan></text><text x="50" y="577" font-size="16" xml:space="preserve"><tspan fill="#f0f6fc" font-weight="700">Intern</tspan></text><text x="50" y="599" font-size="14" xml:space="preserve"><tspan fill="#6e7681" >@ </tspan><tspan fill="#7ee787" font-weight="700">Siemens Energy · Kuwait</tspan></text><text x="50" y="621" font-size="13" xml:space="preserve"><tspan fill="#6e7681" >May 2024 → Jun 2024</tspan></text><text x="50" y="645" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >IT ticketing and support, Microsoft</tspan></text><text x="50" y="664" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >Azure administration, developer</tspan></text><text x="50" y="683" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >onboarding</tspan></text><rect x="50.0" y="698" width="56.0" height="25" rx="12.5" fill="#161d27" stroke="#7ee787" stroke-opacity=".35"/>
+<text x="60" y="716" font-size="12" xml:space="preserve"><tspan fill="#c9d1d9" >Azure</tspan></text>
+<rect x="114.0" y="698" width="48.8" height="25" rx="12.5" fill="#161d27" stroke="#7ee787" stroke-opacity=".35"/>
+<text x="124.0" y="716" font-size="12" xml:space="preserve"><tspan fill="#c9d1d9" >ITSM</tspan></text></g>
+<g class="fade" style="animation-delay:0.81s"><circle cx="26" cy="761" r="5" fill="#6e7681"/>
+<text x="50" y="766" font-size="13" xml:space="preserve"><tspan fill="#e3b341" >0000001</tspan><tspan fill="#6e7681" > initial commit</tspan></text></g>
+</svg>

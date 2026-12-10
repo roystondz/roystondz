@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="268" viewBox="0 0 600 268" role="img" aria-label="Sign Language Recognition: Real-time ASL hand-gesture recognition from a webcam: MediaPipe for hand detection, a Keras classifier for letters, plus a tool for collecting data to train new gestures. Stack: Python, MediaPipe, TensorFlow, OpenCV.">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="308" viewBox="0 0 400 308" role="img" aria-label="Sign Language Recognition: Real-time ASL hand-gesture recognition from a webcam: MediaPipe for hand detection, a Keras classifier for letters, plus a tool for collecting data to train new gestures. Stack: Python, MediaPipe, TensorFlow, OpenCV.">
 <title>Sign Language Recognition: Real-time ASL hand-gesture recognition from a webcam: MediaPipe for hand detection, a Keras classifier for letters, plus a tool for collecting data to train new gestures. Stack: Python, MediaPipe, TensorFlow, OpenCV.</title>
 <style>
 text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;}
@@ -15,25 +15,26 @@ text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Libe
 <radialGradient id="glow" cx=".88" cy=".05" r=".75"><stop offset="0" stop-color="#d2a8ff" stop-opacity=".16"/><stop offset="1" stop-color="#d2a8ff" stop-opacity="0"/></radialGradient>
 <radialGradient id="glow2" cx=".05" cy="1" r=".6"><stop offset="0" stop-color="#79c0ff" stop-opacity=".08"/><stop offset="1" stop-color="#79c0ff" stop-opacity="0"/></radialGradient>
 </defs>
-<rect x=".5" y=".5" width="599" height="267" rx="14" fill="#0b0f14" stroke="#232c38"/>
-<rect x="1" y="1" width="598" height="266" rx="14" fill="url(#glow)"/>
-<rect x="1" y="1" width="598" height="266" rx="14" fill="url(#glow2)"/>
+<rect x=".5" y=".5" width="399" height="307" rx="14" fill="#0b0f14" stroke="#232c38"/>
+<rect x="1" y="1" width="398" height="306" rx="14" fill="url(#glow)"/>
+<rect x="1" y="1" width="398" height="306" rx="14" fill="url(#glow2)"/>
 
-<rect x="1" y="22" width="4" height="224" rx="2" fill="#d2a8ff"/>
-<text x="28" y="40" font-size="14" xml:space="preserve"><tspan fill="#6e7681" >~/projects/</tspan><tspan fill="#d2a8ff" >sign-language</tspan></text>
-<text x="576" y="40" font-size="13" xml:space="preserve" text-anchor="end"><tspan fill="#6e7681" >Computer vision · 2026</tspan></text>
-<text x="28" y="80" font-size="25" xml:space="preserve"><tspan fill="#f0f6fc" font-weight="800">Sign Language Recognition</tspan></text>
-<text x="28" y="114" font-size="15" xml:space="preserve"><tspan fill="#c9d1d9" >Real-time ASL hand-gesture recognition from a webcam:</tspan></text>
-<text x="28" y="137" font-size="15" xml:space="preserve"><tspan fill="#c9d1d9" >MediaPipe for hand detection, a Keras classifier for</tspan></text>
-<text x="28" y="160" font-size="15" xml:space="preserve"><tspan fill="#c9d1d9" >letters, plus a tool for collecting data to train new</tspan></text>
-<text x="28" y="183" font-size="15" xml:space="preserve"><tspan fill="#c9d1d9" >gestures.</tspan></text>
-<rect x="28.0" y="221" width="66.8" height="26" rx="13.0" fill="#161d27" stroke="#d2a8ff" stroke-opacity=".35"/>
-<text x="38" y="240" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >Python</tspan></text>
-<rect x="102.8" y="221" width="90.2" height="26" rx="13.0" fill="#161d27" stroke="#d2a8ff" stroke-opacity=".35"/>
-<text x="112.8" y="240" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >MediaPipe</tspan></text>
-<rect x="201.0" y="221" width="98.0" height="26" rx="13.0" fill="#161d27" stroke="#d2a8ff" stroke-opacity=".35"/>
-<text x="211.0" y="240" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >TensorFlow</tspan></text>
-<rect x="307.0" y="221" width="66.8" height="26" rx="13.0" fill="#161d27" stroke="#d2a8ff" stroke-opacity=".35"/>
-<text x="317.0" y="240" font-size="13" xml:space="preserve"><tspan fill="#c9d1d9" >OpenCV</tspan></text>
-<text x="576" y="80" font-size="18" xml:space="preserve" text-anchor="end"><tspan fill="#6e7681" >↗</tspan></text>
+<rect x="1" y="22" width="4" height="264" rx="2" fill="#d2a8ff"/>
+<text x="24" y="36" font-size="12" xml:space="preserve"><tspan fill="#6e7681" >~/projects/</tspan><tspan fill="#d2a8ff" >sign-language</tspan></text>
+<text x="24" y="70" font-size="22" xml:space="preserve"><tspan fill="#f0f6fc" font-weight="800">Sign Language Recognition</tspan></text>
+<text x="380" y="70" font-size="18" xml:space="preserve" text-anchor="end"><tspan fill="#6e7681" >↗</tspan></text>
+<text x="24" y="94" font-size="12" xml:space="preserve"><tspan fill="#6e7681" >Computer vision · 2026</tspan></text>
+<text x="24" y="126" font-size="15" xml:space="preserve"><tspan fill="#c9d1d9" >Real-time ASL hand-gesture recognition</tspan></text>
+<text x="24" y="148" font-size="15" xml:space="preserve"><tspan fill="#c9d1d9" >from a webcam: MediaPipe for hand</tspan></text>
+<text x="24" y="170" font-size="15" xml:space="preserve"><tspan fill="#c9d1d9" >detection, a Keras classifier for</tspan></text>
+<text x="24" y="192" font-size="15" xml:space="preserve"><tspan fill="#c9d1d9" >letters, plus a tool for collecting</tspan></text>
+<text x="24" y="214" font-size="15" xml:space="preserve"><tspan fill="#c9d1d9" >data to train new gestures.</tspan></text>
+<rect x="24.0" y="266" width="63.2" height="25" rx="12.5" fill="#161d27" stroke="#d2a8ff" stroke-opacity=".35"/>
+<text x="34" y="284" font-size="12" xml:space="preserve"><tspan fill="#c9d1d9" >Python</tspan></text>
+<rect x="95.2" y="266" width="84.8" height="25" rx="12.5" fill="#161d27" stroke="#d2a8ff" stroke-opacity=".35"/>
+<text x="105.2" y="284" font-size="12" xml:space="preserve"><tspan fill="#c9d1d9" >MediaPipe</tspan></text>
+<rect x="188.0" y="266" width="92.0" height="25" rx="12.5" fill="#161d27" stroke="#d2a8ff" stroke-opacity=".35"/>
+<text x="198.0" y="284" font-size="12" xml:space="preserve"><tspan fill="#c9d1d9" >TensorFlow</tspan></text>
+<rect x="288.0" y="266" width="63.2" height="25" rx="12.5" fill="#161d27" stroke="#d2a8ff" stroke-opacity=".35"/>
+<text x="298.0" y="284" font-size="12" xml:space="preserve"><tspan fill="#c9d1d9" >OpenCV</tspan></text>
 </svg>
