@@ -9,6 +9,7 @@
 
 <br/>
 
+<a href="https://roystondsouzav3.vercel.app"><img src="https://img.shields.io/badge/portfolio-roystondsouzav3-ffa657?style=for-the-badge&logo=vercel&logoColor=ffa657&labelColor=0b0f14&color=141a22" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/royston-akash-dsouza"><img src="https://img.shields.io/badge/linkedin-royston--akash--dsouza-79c0ff?style=for-the-badge&logo=linkedin&logoColor=79c0ff&labelColor=0b0f14&color=141a22" alt="LinkedIn" /></a>
 <a href="https://x.com/roy_dz_"><img src="https://img.shields.io/badge/x-@roy__dz__-d2a8ff?style=for-the-badge&logo=x&logoColor=d2a8ff&labelColor=0b0f14&color=141a22" alt="X" /></a>
 <a href="https://github.com/roystondz?tab=repositories"><img src="https://img.shields.io/badge/repos-64%2B-7ee787?style=for-the-badge&logo=github&logoColor=7ee787&labelColor=0b0f14&color=141a22" alt="Repositories" /></a>

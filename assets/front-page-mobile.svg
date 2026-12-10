@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 360 1409.52" width="360" height="1409.52" role="img" aria-label="The Daily Royston — QUIET WEEK AT THE WORKSHOP; INSIDERS SAY SOMETHING BIG IS BREWING">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .04"/></feComponentTransfer>
+    </filter>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-opacity=".3"/></filter>
+  </defs>
+  <style>
+    text { fill: #1b1a17; }
+    .mast { font: 700 34px Georgia, 'Times New Roman', Times, serif; letter-spacing: -1px; }
+    .motto { font: italic 400 15px Georgia, 'Times New Roman', Times, serif; fill: #5e5a51; }
+    .edition { font: 700 12px Georgia, 'Times New Roman', Times, serif; letter-spacing: 1.2px; }
+    .head { font: 700 25px Georgia, 'Times New Roman', Times, serif; letter-spacing: -.3px; }
+    .deck { font: italic 400 16px Georgia, 'Times New Roman', Times, serif; fill: #34312b; }
+    .byline { font: italic 400 14px Georgia, 'Times New Roman', Times, serif; fill: #5e5a51; }
+    .body { font: 400 15px Georgia, 'Times New Roman', Times, serif; }
+    .dropcap { font-weight: 700; font-family: Georgia, 'Times New Roman', Times, serif; }
+    .section { font: 700 16px Georgia, 'Times New Roman', Times, serif; }
+    .note { font: italic 400 13px Georgia, 'Times New Roman', Times, serif; fill: #5e5a51; }
+    .row { font: 400 15px Georgia, 'Times New Roman', Times, serif; }
+    .num { font-weight: 700; font-variant-numeric: tabular-nums; }
+    .side { font: 400 14px Georgia, 'Times New Roman', Times, serif; fill: #2b2924; }
+    .repo { font: 700 18px Georgia, 'Times New Roman', Times, serif; }
+    .meta { font: 400 13px Georgia, 'Times New Roman', Times, serif; fill: #5e5a51; }
+    .tick { font: 700 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #f5f0e4; letter-spacing: .4px; }
+    .ticker { animation: tick linear infinite; }
+    @keyframes tick { to { transform: translateX(-742px); } }
+    .live { animation: live 1.6s ease-in-out infinite; }
+    @keyframes live { 50% { opacity: .15; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="340" height="1389.52" fill="#f5f0e4" filter="url(#shadow)"/>
+  <rect width="340" height="1389.52" filter="url(#grain)"/>
+  <text x="170" y="44.519999999999996" class="mast" text-anchor="middle" textLength="304" lengthAdjust="spacingAndGlyphs">The Daily Royston</text>
+  <text x="170" y="70.52" class="motto" text-anchor="middle">“All the code that’s fit to ship.”</text>
+  <rect x="18" y="88.52" width="304" height="1" fill="#1b1a17"/>
+  <text x="170" y="108.52" class="edition" text-anchor="middle">DEC 9, 2026  ·  VOL. V  ·  NO. 1,504</text>
+  <rect x="18" y="118.52" width="304" height="3" fill="#1b1a17"/><rect x="18" y="123.52" width="304" height="1" fill="#1b1a17"/>
+  <text x="18" y="165.51999999999998" class="head">QUIET WEEK AT THE</text>
+  <text x="18" y="195.51999999999998" class="head">WORKSHOP; INSIDERS</text>
+  <text x="18" y="225.51999999999998" class="head">SAY SOMETHING BIG</text>
+  <text x="18" y="255.51999999999998" class="head">IS BREWING</text>
+  <text x="18" y="285.52" class="deck">Repositories sit idle, terminals dark.</text>
+  <text x="18" y="307.52" class="deck">Analysts expect activity to resume</text>
+  <text x="18" y="329.52" class="deck">without warning.</text>
+  <rect x="18" y="359.52" width="304" height="1" fill="#1b1a17" opacity=".3"/>
+  <text x="18" y="389.52" class="byline">By our GitHub correspondent  ·  9 Dec, 11:52 UTC</text>
+  <text x="16" y="466.52" class="dropcap" style="font-size:81px">R</text>
+  <text x="88" y="420.52" class="body">oyston Akash Dsouza, the</text>
+  <text x="88" y="443.52" class="body">full-stack developer behind</text>
+  <text x="88" y="466.52" class="body">eventify, rooftop-rush and</text>
+  <text x="18" y="489.52" class="body">roystonakashdsouza.in, filed no public</text>
+  <text x="18" y="512.52" class="body">commits this week. Previous editions</text>
+  <text x="18" y="535.52" class="body">have noted that such silences tend to</text>
+  <text x="18" y="558.52" class="body">precede a launch.</text>
+  <text x="18" y="587.52" class="body">Readers are advised to keep an eye on</text>
+  <text x="18" y="610.52" class="body">the workshop below. Those hoping to</text>
+  <text x="18" y="633.52" class="body">collaborate are directed to the</text>
+  <text x="18" y="656.52" class="body">classifieds.</text>
+  <rect x="18" y="683.52" width="304" height="1" fill="#1b1a17" opacity=".3"/>
+  <text x="18" y="707.52" class="section">Markets</text>
+  <text x="322" y="707.52" class="note" text-anchor="end">share · vs last wk</text>
+  <text x="18" y="735.52" class="note">Markets closed. No trading this week.</text>
+  <rect x="18" y="767.52" width="304" height="1" fill="#1b1a17" opacity=".3"/>
+  <text x="18" y="791.52" class="section">Forecast</text>
+  <text x="18" y="817.52" class="side">Clear skies. Light refactoring possible</text>
+  <text x="18" y="838.52" class="side">later in the week.</text>
+  <rect x="18" y="865.52" width="304" height="1" fill="#1b1a17" opacity=".3"/>
+  <text x="18" y="889.52" class="section">Classifieds</text>
+  <text x="18" y="915.52" class="side">Wanted: interesting problems and ambitious</text>
+  <text x="18" y="936.52" class="side">teams. Write to roystonad2004@gmail.com.</text>
+  <rect x="18" y="971.52" width="304" height="1" fill="#1b1a17" opacity=".3"/>
+  <text x="18" y="995.52" class="section">On the workbench</text>
+  <text x="18" y="1027.52" class="repo">eventify</text>
+  <circle cx="22" cy="1045.52" r="4" fill="#e0b500"/>
+  <text x="32" y="1050.52" class="meta">JavaScript  ·  4 weeks ago</text>
+  <text x="18" y="1073.52" class="side">No description on file. Our reporters are</text>
+  <text x="18" y="1094.52" class="side">investigating.</text>
+  <text x="18" y="1141.52" class="repo">rooftop-rush</text>
+  <circle cx="22" cy="1159.52" r="4" fill="#3178c6"/>
+  <text x="32" y="1164.52" class="meta">TypeScript  ·  5 weeks ago</text>
+  <text x="18" y="1187.52" class="side">No description on file. Our reporters are</text>
+  <text x="18" y="1208.52" class="side">investigating.</text>
+  <text x="18" y="1255.52" class="repo">roystonakashdsouza.in</text>
+  <circle cx="22" cy="1273.52" r="4" fill="#3178c6"/>
+  <text x="32" y="1278.52" class="meta">TypeScript  ·  5 weeks ago</text>
+  <text x="18" y="1301.52" class="side">No description on file. Our reporters are</text>
+  <text x="18" y="1322.52" class="side">investigating.</text>
+  <rect x="0" y="1355.52" width="340" height="34" fill="#1b1a17"/>
+  <svg x="0" y="1355.52" width="340" height="34"><g class="ticker" style="animation-duration:19s">
+    <text x="0" y="22" class="tick" xml:space="preserve">COMMITS THIS WEEK 0    ◆    PUBLIC REPOS 65    ◆    STARS ★ 13    ◆    FOLLOWERS 14    ◆    </text>
+    <text x="742" y="22" class="tick" xml:space="preserve">COMMITS THIS WEEK 0    ◆    PUBLIC REPOS 65    ◆    STARS ★ 13    ◆    FOLLOWERS 14    ◆    </text>
+  </g></svg>
+</svg>
